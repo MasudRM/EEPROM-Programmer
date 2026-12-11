@@ -1,1 +1,46 @@
+Main controller
+☐ 2 × PIC16F877A-I/P PDIP-40
+☐ 1 × 40-pin DIP socket
+☐ 2 × 4 MHz crystal
+☐ 4 × 22 pF capacitors
+☐ 2 × reset buttons
+☐ 10 × 100 nF capacitors
+☐ 4 × 10 µF capacitors
 
+USB and serial
+☐ 2 × CH340C SOP-16
+☐ 2 × USB-C USB 2.0 receptacles
+☐ 10 × 5.1 kΩ resistors
+☐ 2 × USBLC6-2 ESD protectors
+☐ 2 × USB resettable fuses
+
+Power and I²C
+☐ 2 × AP2112K-3.3 regulators
+☐ 2 × PCA9306 translators
+☐ 10 × 4.7 kΩ resistors
+☐ 10 × 10 kΩ resistors
+☐ 3 × 2N7002 transistors
+☐ 2 × voltage selector arrangements
+
+EEPROM and sockets
+☐ 2 × 24LC02B-I/P
+☐ 2 × 24LC16B-I/P
+☐ 3 × 24LC256-I/P
+☐ 2 × 8-pin ZIF sockets
+☐ 3 × SOIC-8 to DIP-8 adapters
+☐ 2 × standard 8-pin DIP sockets
+
+LED and controls
+☐ 2 × green LEDs
+☐ 2 × blue LEDs
+☐ 2 × yellow LEDs
+☐ 2 × red LEDs
+☐ 15 × 1 kΩ resistors
+☐ 2 × ICSP headers
+
+PCB and assembly
+☐ 5 × custom 2-layer PCBs
+☐ Header and jumper assortment
+☐ Test-point pins
+☐ 4 × M3 standoffs and screws
+☐ 1 × suitable enclosure
