@@ -8,7 +8,7 @@ Name:			Md. Masud Rana
 Program:		B.Sc
 Dept:			Electrical And Electronics Engineering
 Batch:			15 (Evening)
-ID:			2022200510022
+ID:			
 ~~~
 
 ## Design Consideration
@@ -23,7 +23,7 @@ ID:			2022200510022
 
 2. Hardware and Architecture Selection:
 
-	PIC Based - PIC16F888A MCU  
+	PIC Based - PIC16F877A MCU  
 	Language - BASIC  
 	IDE: PIC BASIC SIMULATOR IDE
 
